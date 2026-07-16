@@ -1,8 +1,10 @@
 # Carbon Tracker
 
-Carbon Tracker es una aplicacion de escritorio en Python para cargar un archivo Excel y procesar datos de emisiones de CO2 mediante una interfaz grafica.
+CarbonTracker es una herramienta diseñada para evaluar y medir las emisiones de carbono asociadas a diversos componentes y procesos. 
+Creado para ZF Group en el Hackatec llevado a cabo por el ITNL en su etapa local.
+Permite ingresar un archivo de excel y, a través de algoritmos predefinidos, calcula las emisiones estimadas, presentándolas de manera gráfica y comprensible.
 
-## Archivos definitivos
+## Arquitectura
 
 - [`interfaz.py`](./interfaz.py): entrada principal de la aplicacion. Crea la interfaz, permite cargar el archivo `.xlsx` y lanza el flujo de trabajo.
 - [`programa.py`](./programa.py): contiene la logica de procesamiento del archivo Excel y el calculo de emisiones.
@@ -53,9 +55,3 @@ Carbon Tracker/
 - Los demas scripts del repositorio fueron prototipos o versiones intermedias.
 - `programa.py` actualmente usa un nivel fijo de consulta (`nivel_consulta = 2`).
 - La interfaz esta pensada para trabajar con archivos `.xlsx` que sigan la estructura esperada por la logica del proyecto.
-
-## Posibles mejoras
-
-- Permitir que el usuario ingrese el nivel de consulta desde la interfaz.
-- Conectar los datos procesados al grafico y al PDF de forma dinamica.
-- Separar la generacion de PDF en un modulo propio.
